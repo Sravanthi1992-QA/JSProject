@@ -1,0 +1,13 @@
+// let str="hello";
+// console.log(str.length);
+// console.log(str.slice(0,6));
+// console.log(str.slice(-3));
+// console.log(str.slice(1,4));
+// console.log(str.substring(1,4));
+// console.log(str.charAt(2));
+// console.log(str.charAt(2));
+// console.log(str.charCodeAt(0));
+let str1="  hello   ";
+console.log(str1.trimEnd());
+let str2="java_python_rubi_js";
+console.log(str2.split("_"));

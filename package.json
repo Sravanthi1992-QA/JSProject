@@ -1,0 +1,12 @@
+{
+  "name": "jspractice",
+  "version": "1.0.0",
+  "description": "This is my Practicce Project",
+  "license": "ISC",
+  "author": "Sravanthi",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
